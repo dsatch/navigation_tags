@@ -31,7 +31,7 @@ class NavTagsTest < ActiveSupport::TestCase
     page("Second", parent: @blog)
     @hidden = page("Hidden", parent: @home, "no-map": "yes")
     page("Below hidden", parent: @hidden)
-    page("Draft", parent: @home, status: "draft")
+    page("Draft", parent: @home, status: 1)
     page("Missing", parent: @home, class_name: "FileNotFoundPage")
     @catalog = page("Catalog", parent: @home)
   end
