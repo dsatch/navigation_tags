@@ -16,12 +16,10 @@ module RadiantNavigationTags
 
       *Attributes:*
 
-      * @root@: where to start building the menu from, such as "/products" for a menu of what's below it. Defaults to "/".
-        It can also go between the tags: @<r:nav><r:url /></r:nav>@.
+      * @root@: where to start building the menu from, such as "/products" for a menu of what's below it. Defaults to "/". It can also go between the tags: @<r:nav><r:url /></r:nav>@.
       * @depth@: defaults to 1, which means no lists within the list. Use 2 or more for those.
       * @expand_all@: opens every page's list, not only the ones the current page is in.
-      * @prepend_urls@, @append_urls@: addresses to add before or after the others, separated by commas. For another
-        site's, a label can follow after a semicolon, as in @http://example.com;Other site@.
+      * @prepend_urls@, @append_urls@: addresses to add before or after the others, separated by commas. For another site's, a label can follow after a semicolon, as in @http://example.com;Other site@.
       * @labels@: link texts for given pages. Otherwise it's the page's breadcrumb.
       * @ids_for_lis@: gives each li an id, its slug after nav_.
       * @ids_for_links@: gives each link an id, its slug after link_.
@@ -47,6 +45,14 @@ module RadiantNavigationTags
     end
 
     # A page in the menu and those below it. For r:nav's own use.
+    desc %{
+      Renders one page of a menu and the pages below it, for @<r:nav />@. It isn't for use on
+      its own, and renders nothing there.
+
+      *Usage:*
+
+      <pre><code><r:nav depth="2" /></code></pre>
+    }
     tag "sub-nav" do |tag|
       menu, page = tag.locals.nav_menu, tag.attr[:page]
       next unless menu && page
