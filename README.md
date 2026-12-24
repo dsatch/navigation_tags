@@ -52,3 +52,11 @@ The Globalize2 extension's languages aren't supported, as it isn't on Rails 8.
 
     bundle install
     bundle exec rake
+
+## Acknowledgements
+
+Ryan Heneise wrote the original. Marty Haught, Benny Degezelle and Marcus Derencius worked on it after that. Rails 8 version by Dean Satchell.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

@@ -7,6 +7,7 @@ Gem::Specification.new do |spec|
   spec.homepage    = "https://github.com/dsatch/navigation_tags"
   spec.summary     = "Navigation menus from a Radiant site's pages"
   spec.description = "Radiant CMS extension with the r:nav Radius tag, which makes a menu, as nested lists, from the site's pages."
+  spec.license     = "MIT"
 
   spec.required_ruby_version = ">= 3.3"
 
@@ -16,6 +17,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency "radiant"
 
   spec.files = Dir.chdir(File.expand_path(__dir__)) do
-    Dir["{app,config,db}/**/*", "lib/**/*", "README.md"]
+    Dir["{app,config,db}/**/*", "lib/**/*", "LICENSE", "README.md"]
   end
 end
